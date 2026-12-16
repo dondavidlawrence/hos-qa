@@ -1,0 +1,3 @@
+# Nothing is required: the offline mode uses only the Python standard library (3.10+).
+# Optional, for plain-English answers written by Claude:
+anthropic
