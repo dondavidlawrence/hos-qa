@@ -1,5 +1,7 @@
 # Hours-of-Service Q&A
 
+**[Try the demo](https://donalddlawrence.com/hos-demo.html)** — Ask a hours-of-service question and see the cited rule text; study aid, not legal advice.
+
 Ask an hours-of-service question in plain words and get back the exact federal rule that answers it, with the citation.
 
 ```
