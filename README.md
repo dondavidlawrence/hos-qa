@@ -2,6 +2,10 @@
 
 **[Try the demo](https://donalddlawrence.com/hos-demo.html)** — Ask an hours-of-service question and see the cited rule text; study aid, not legal advice.
 
+![Hours-of-Service Q&A demo screenshot: 30-minute break query retrieves 49 CFR 395.3(a)(3)(ii) and links to the current eCFR.](docs/live-demo-screenshot-2026-12-22.jpg)
+
+*Live demo screenshot: educational retrieval from the dated corpus, not legal or compliance advice.*
+
 Ask an hours-of-service question in plain words and get back the exact federal rule that answers it, with the citation.
 
 ```
@@ -73,5 +77,3 @@ The holdout numbers are the honest ones: keyword search handles the common phras
 ## Updating the rule text
 
 Each file in `corpus/` starts with the eCFR source address and the date it was copied. To refresh, copy the current text from those pages, keep the `@@ citation | topic` lines, and rerun the tests.
-
-<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/65a9978e-b1bd-4704-ae87-c4baec2d66ec" />
