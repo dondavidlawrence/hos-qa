@@ -73,3 +73,5 @@ The holdout numbers are the honest ones: keyword search handles the common phras
 ## Updating the rule text
 
 Each file in `corpus/` starts with the eCFR source address and the date it was copied. To refresh, copy the current text from those pages, keep the `@@ citation | topic` lines, and rerun the tests.
+
+<img width="1348" height="926" alt="clipboard" src="https://github.com/user-attachments/assets/65a9978e-b1bd-4704-ae87-c4baec2d66ec" />
